@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" fill="none">
+  <defs>
+    <linearGradient id="bbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f9b27a"/>
+      <stop offset="35%" stop-color="#e85002"/>
+      <stop offset="80%" stop-color="#c10801"/>
+      <stop offset="100%" stop-color="#5a0500"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#bbg)" d="M40 10h95c30 0 50 18 50 46 0 20-11 33-26 39 19 5 31 21 31 44 0 31-22 51-56 51H40V10zm26 26v62h54c18 0 28-11 28-31s-10-31-28-31H66zm0 88v68h61c20 0 32-13 32-34s-12-34-32-34H66z"/>
+  <polygon fill="#0a0a0a" points="118,150 124,166 141,166 127,176 132,193 118,183 104,193 109,176 95,166 112,166"/>
+</svg>
